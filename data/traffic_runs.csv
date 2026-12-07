@@ -1,0 +1,15 @@
+cycle,mode,start_time,outcome,detail,seconds
+1,valid,2026-10-12 07:47:02,attach_ok,10.45.0.2,36
+2,unknown_imsi,2026-10-12 07:47:40,attach_reject,emm_cause 8,62
+1,valid,2026-10-12 07:50:27,attach_ok,10.45.0.3,35
+2,valid,2026-10-12 07:51:06,attach_ok,10.45.0.4,38
+3,valid,2026-10-12 07:51:47,attach_ok,10.45.0.5,35
+4,unknown_imsi,2026-10-12 07:52:25,timeout,,70
+5,valid,2026-10-12 07:53:38,attach_ok,10.45.0.6,35
+6,valid,2026-10-12 07:54:17,attach_ok,10.45.0.7,38
+7,valid,2026-10-12 07:54:58,attach_ok,10.45.0.8,35
+8,unknown_imsi,2026-10-12 07:55:35,timeout,,70
+9,valid,2026-10-12 07:56:49,attach_ok,10.45.0.9,35
+10,valid,2026-10-12 07:57:27,attach_ok,10.45.0.10,35
+11,valid,2026-10-12 07:58:05,attach_ok,10.45.0.11,34
+12,unknown_imsi,2026-10-12 07:58:42,attach_reject,emm_cause 8,31

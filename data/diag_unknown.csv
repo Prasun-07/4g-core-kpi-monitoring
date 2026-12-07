@@ -1,0 +1,5 @@
+cycle,mode,start_time,outcome,detail,seconds
+1,unknown_imsi,2026-10-12 08:10:31,timeout,,70
+2,unknown_imsi,2026-10-12 08:11:44,timeout,,69
+3,unknown_imsi,2026-10-12 08:12:56,timeout,,69
+4,unknown_imsi,2026-10-12 08:14:08,attach_reject,emm_cause 8,31

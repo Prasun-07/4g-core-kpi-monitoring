@@ -1,0 +1,4 @@
+cycle,mode,start_time,outcome,detail,seconds
+1,valid,2026-10-12 09:26:27,attach_ok,10.45.0.15,37
+2,valid,2026-10-12 09:27:07,attach_ok,10.45.0.16,35
+3,valid,2026-10-12 09:27:45,attach_ok,10.45.0.17,35

@@ -1,0 +1,11 @@
+m_tmsi=-1073741165
+mcc=1
+mnc=1
+mme_group_id=2
+mme_code=1
+tx_count=4
+rx_count=4
+int_alg=2
+enc_alg=0
+ksi=2
+k_asme=82a3a67f8456aa4e50cbb4f4f3c2c6ef5583fbe942e0d023dfe3b2c874bd79a2

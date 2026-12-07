@@ -1,0 +1,5 @@
+time,event,alarm,detail
+2026-10-12 09:29:52,RAISED,METRICS_DOWN:hss,metrics endpoint 127.0.0.8:9090 unreachable
+2026-10-12 09:29:52,RAISED,SERVICE_DOWN:hss,open5gs-hssd is not active
+2026-10-12 09:31:35,CLEARED,METRICS_DOWN:hss,
+2026-10-12 09:31:35,CLEARED,SERVICE_DOWN:hss,
